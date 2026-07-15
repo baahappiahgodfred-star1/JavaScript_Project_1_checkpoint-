@@ -35,3 +35,6 @@ This practice helped me improve my problem-solving skills. I got better at think
 
 ## Conclusion
 This checkpoint helped me practice coding in a practical way. I will continue solving more problems to improve my level.
+
+## Author 
+**Godfred Appiah Baah**
